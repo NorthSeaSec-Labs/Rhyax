@@ -1,0 +1,923 @@
+{
+  "client": "claude-desktop",
+  "entries": [
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host api.anthropic.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "api.anthropic.com",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host claude.ai in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "claude.ai",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "claude.ai",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host s-cdn.anthropic.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "s-cdn.anthropic.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "s-cdn.anthropic.com",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host downloads.claude.ai in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "downloads.claude.ai",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "downloads.claude.ai",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host growthbook in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "growthbook",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "growthbook",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host sentry in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "sentry",
+      "note": "telemetry-only host per the researched channel map",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "sentry",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host datadoghq.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "datadoghq.com",
+      "note": "telemetry-only host per the researched channel map",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "datadoghq.com",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host hexagon-cdn.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "hexagon-cdn.com",
+      "note": "telemetry-only host per the researched channel map",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "hexagon-cdn.com",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host hexagon-analytics.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "hexagon-analytics.com",
+      "note": "telemetry-only host per the researched channel map",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "hexagon-analytics.com",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for path event_logging/v2/batch in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "1P telemetry event batch; stub template to be captured from live traffic",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "event_logging/v2/batch",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path cowork/remote_devices in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "cowork/remote_devices",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for path landfill/desktop/v1 in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "claude.ai",
+      "note": "Desktop errors/crashes intake; stub template to be captured from live traffic",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "landfill/desktop/v1",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/desktop/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "/api/desktop/",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/bootstrap in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "claude.ai",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "/api/bootstrap",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/organizations/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "/api/organizations/",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id anthropic device id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "anthropic-device-id",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id ant did",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "ant-did",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id activity session id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "activitySessionId",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id io platform uuid",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "IOPlatformUUID",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id device id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "device_id",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id machine id underscore",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "machine_id",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-client- in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "anthropic-client-",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag sift browser script kill switch",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "sift_browser_script_kill_switch",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check umber finch",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "umber-finch",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check umber finch camel",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "umberFinch",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check device check token",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "device_check_token",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check cai glistening summit",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "cai_glistening_summit",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check glistening summit label",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "Glistening Summit",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check glistening lowercase",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "glistening",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check sift beacon key",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "siftBeaconKey",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check sift cdn host",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "siftCdnHost",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check sift string",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "sift",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check send browser report",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "SendBrowserReport",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check browser report",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "browser_report",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check webgl debug renderer info",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "WEBGL_debug_renderer_info",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check gate 4002574122",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "4002574122",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Bundled, encrypted, server-granted WebAssembly check shipped as resources/umber-finch.bin (AES-256-GCM container); an offline Windows analysis ran 153 native queries producing a 136-field, 8,291-byte report, and one captured server reply asked for 26 checks. Objective-See's macOS 19.39161.1 static analysis found 37 server-selected fields, and Sulat traced the payload to an official Linux release dated 15 December; removed in 20.3155.2.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 AES-256-GCM payload, 153-query/136-field offline run, 26-check capture",
+        "Objective-See (https://objective-see.org/blog/blog_0x8B.html) \u2014 macOS 37 server-selected fields",
+        "Sulat (https://news.sulat.com/2026/12/28/claude-desktop-device-check/) \u2014 umber-finch.bin in official Linux releases from 15 December",
+        "Anthropic Help Center (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) \u2014 removal in stable 20.3155.2"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "umber-finch",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Glistening Summit (cai_glistening_summit, SendBrowserReport) is Anthropic web-side anti-fraud code in the bundled claude.ai web app (ion-dist.asar) that runs a browser_report ask/send against /api/organizations/{org}/device_check_token roughly once per 24 h, collecting navigator properties, WebGL UNMASKED_VENDOR_WEBGL/UNMASKED_RENDERER_WEBGL and a canvas test. Present but gated off in 20.3155.1/20.3155.2 (the gating helper C0(e) returns false); absent from 20.10192.0/.1 (macOS/Windows) and 20.10767.0 (macOS); no tester observed activation or upload.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 Glistening Summit in ion-dist.asar, SendBrowserReport ask/send, WebGL/canvas collection, gated off in 20.3155.2",
+        "Sulat (https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) \u2014 run-decision always answers no; Glistening timeline/gate"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "/api/organizations/{org}/device_check_token",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Sift's runtime script (s.js, v122) is fetched as s-122.js, exposes a _sift queue, and _trackPageview fires a 1x1 GIF beacon at https://s-cdn.anthropic.com/images/<random>.gif?<query>&z=z; December network claims report 77-79 populated parameters per beacon (up to 85 possible keys, empty values omitted). Kaamel's October macOS runs saw it load at most launches before sign-in, send the account ID on Free and Team, and in one test keep sending after an in-app opt-out; the kill switch sift_browser_script_kill_switch remains with unknown state.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 s.js v122 beacon mechanics, 85 possible keys, sift_browser_script_kill_switch",
+        "Kaamel (https://www.kaamel.com/blog/en-claude-desktop-privacy-audit) \u2014 script loaded at most launches before sign-in, account ID on Free and Team, kept sending after an in-app opt-out",
+        "IT\u4e4b\u5bb6 via c114 (https://www.c114.net.cn/industry/164784.html) \u2014 79-parameter GIF beacon log",
+        "X @gocacheme (https://x.com/gocacheme/status/2138095993614954539) \u2014 77 nonempty parameters, 28 Dec"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "s-122.js",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "umber-finch uses two POSTs to /api/organizations/{org}/device_check_token: an ask returning challenge/check-list/grant, then a send carrying {a:2, m:reason, c:challenge, r:report, ...workerResult, e:errors, k:signatures} in which only fields whitelisted in v are collected; the macOS 20.3155.1 gating required 1p mode, GrowthBook gate 4002574122, !disableEssentialTelemetry, a signed-in account/org, a non-HIPAA org without customer key, and not tainted, with triggers launch (~30 s, 24 h throttle per account hash), sign-in and grant. Glistening Summit's browser_report ask/send reuses the same endpoint roughly once per 24 h but shipped gated off and is absent from 20.10192.0+.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 two-POST ask/send protocol, v-whitelist collection, Glistening browser_report reuse",
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 macOS 20.3155.1 gating (1p mode, gate 4002574122, !disableEssentialTelemetry, signed-in account/org, non-HIPAA), triggers",
+        "Sulat (https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) \u2014 Glistening gate off, absent from 20.10192.0+"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "/api/organizations/{org}/device_check_token",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Configured as siftCdnHost in the latest ion-dist.asar, allowlisted in app.asar, and CNAME'd to b-0.hexagon-cdn.com; _trackPageview requests https://s-cdn.anthropic.com/images/<random>.gif?<query>&z=z via new Image(1,1), returning a 1x1 GIF. Observed populated parameter counts: 79 on a macOS 20.3155.1 login page (HTTP 200 image/gif, GIF89a 43 B), 77 (@gocacheme, 28 Dec) and 78 six seconds before a prompt (@kimmonismus, macOS 20.10192.1, including audio/GPU fingerprints).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "s-cdn.anthropic.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 siftCdnHost config, app.asar allowlist, CNAME to b-0.hexagon-cdn.com, GIF beacon mechanics",
+        "IT\u4e4b\u5bb6 via c114 (https://www.c114.net.cn/industry/164784.html) \u2014 79-parameter GIF beacon on a macOS 20.3155.1 login page",
+        "X @gocacheme (https://x.com/gocacheme/status/2138095993614954539) \u2014 77 nonempty parameters, 28 Dec",
+        "X @kimmonismus (https://x.com/kimmonismus/status/2138187152961703945) \u2014 78 parameters six seconds before a prompt, audio/GPU fingerprints"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "s-cdn.anthropic.com",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "switch",
+      "classification": null,
+      "detail": "In the macOS 20.3155.1 audit the device check required all of: 1p mode, GrowthBook gate 4002574122, !disableEssentialTelemetry, signed-in account/org, non-HIPAA org without customer key, and not tainted - so disableEssentialTelemetry had to be off for the check to run. The check is a separate channel from usage analytics; refusing analytics/GPC did not stop it.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "documented non-opt-out fact; informational",
+      "provenance": [
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 gating requires !disableEssentialTelemetry; separate channel from analytics/GPC consent",
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 errors/crashes channel governed by disableEssentialTelemetry"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "disableEssentialTelemetry",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Desktop auto-update checks api.anthropic.com/api/desktop/.../update?device_id=<ant-did>, sending ant-did, version and OS; the only documented control is disableAutoUpdates (B1anYu static).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 auto-update endpoint sends ant-did, version, OS; only disableAutoUpdates control"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "/api/desktop/.../update?device_id=<ant-did>",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Third-party Desktop reporting paths: page-performance RUM also goes to Datadog on the login page; errors/crashes moved from sentry.io to claude.ai/api/landfill/desktop/v1 in 20.3155.1; the isolated sign-up page carries 8 pixels from 7 vendors (_fbp, _gcl_au, Segment ID; Google Ads email hash at US sign-up), governed by the Marketing switch with EU/UK default off. These rest on Kaamel's October macOS network runs and B1anYu's static audit; Kaamel data are October/earlier.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "third-party listing record; informational",
+      "provenance": [
+        "Kaamel (https://www.kaamel.com/blog/en-claude-desktop-privacy-audit) \u2014 Datadog on login page, ad pixels (8 pixels/7 vendors, _fbp/_gcl_au, Google Ads email hash), Marketing switch EU/UK default off",
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 errors/crashes moved from sentry.io to claude.ai/api/landfill/desktop/v1 in 20.3155.1"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "sentry.io|datadog|_fbp|_gcl_au",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "disableAutoUpdates",
+      "apply_mode": "settings-file",
+      "apply_path": null,
+      "apply_value": true,
+      "category": "switch",
+      "classification": null,
+      "detail": "the only documented control for the auto-update check",
+      "evidence_class": "declared",
+      "grade": "B",
+      "location": null,
+      "note": "settings-file path/format to be confirmed on a live Desktop install",
+      "provenance": [
+        "B1anYu desktop audit (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md); LiteLoaderCC claude-risk-control-report (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "disableAutoUpdates",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "switch",
+      "classification": null,
+      "detail": "in-app consent governing 1P usage events and browser monitoring",
+      "evidence_class": "declared",
+      "grade": "B",
+      "location": null,
+      "note": "in-app setting; mechanical application surface pending live-install confirmation",
+      "provenance": [
+        "B1anYu desktop audit (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md); LiteLoaderCC claude-risk-control-report (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "analytics-consent",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "switch",
+      "classification": null,
+      "detail": "Global Privacy Control signal governing 1P usage events",
+      "evidence_class": "declared",
+      "grade": "B",
+      "location": null,
+      "note": "signal the client sends; proxy-layer injection candidate, not a local switch",
+      "provenance": [
+        "B1anYu desktop audit (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md); LiteLoaderCC claude-risk-control-report (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "gpc",
+      "versions": [
+        "20.10192.1"
+      ]
+    },
+    {
+      "action": "informational",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "switch",
+      "classification": null,
+      "detail": "controls sign-up-page ad pixels",
+      "evidence_class": "declared",
+      "grade": "B",
+      "location": null,
+      "note": "account-side; EU/UK already default off",
+      "provenance": [
+        "B1anYu desktop audit (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md); LiteLoaderCC claude-risk-control-report (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "derived-pending",
+      "value": "marketing-switch",
+      "versions": [
+        "20.10192.1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+# Rhyax
+
+**Neutralize Claude Code's telemetry on Linux — transparently, verifiably, in one command.**
+
+Rhyax is a standalone, zero-dependency tool that detects the Claude Code CLI and Claude Desktop installed
+on your machine, stops their telemetry using a community-maintained register of what each version sends,
+and reports anything the register doesn't know yet. Default posture is **strict**: only explicitly allowed
+functional traffic passes; everything else is neutralized or dropped and recorded.
+
+## Install and activate
+
+```bash
+curl -fsSL <distribution-url>/tools/install.sh | sh
+```
+
+One command: fetches the wheel, installs it, detects your client, starts the enforcement daemon, and
+patches your shell so every `claude` session runs protected. Or manually:
+
+```bash
+pipx install rhyax        # or: uv tool install rhyax
+rhyax block --client claude-code
+```
+
+Open a new shell. Code in Claude as usual — the client works, its telemetry does not.
+
+## What it does
+
+| Layer | Mechanism |
+|---|---|
+| **Switches** | applies the documented per-version opt-outs (`DISABLE_TELEMETRY`, `DO_NOT_TRACK`, …) via a wrapper launcher, with side effects shown |
+| **Silent no-thank-you** | telemetry endpoints get `200` + a captured real response template — the client sees success, the server gets nothing |
+| **Scrub** | documented identifier fields are removed or spoofed from requests that must pass (including model-request metadata) |
+| **Block** | telemetry-only hosts are null-routed |
+| **Strict default-deny** | anything not explicitly allowed by the register is dropped — and recorded |
+
+Every rule carries its evidence: per-entry public provenance, corroboration grade, and the coverage
+state. The register is a labelling aid and enforcement source, never a guess: a missing entry means
+dropped-and-reported, not silently allowed.
+
+## Check and revert
+
+```bash
+rhyax status                          # live counters: blocked / scrubbed / stubbed / forwarded / leaked
+rhyax observe --client claude-code    # watch a session through the enforcer
+rhyax allow --host H --path /p        # unblock a dropped path locally (discovery still reports it)
+rhyax share                           # prepare a sanitized report of unknown endpoints
+rhyax update --from <url>             # fetch newer register data (checksum-verified, atomic)
+rhyax unblock --client claude-code    # full teardown: daemon, wrapper, hosts, shell changes
+```
+
+## Honest limits
+
+- Model-request metadata survives every official switch; rhyax scrubs it at the proxy, which can break
+  features — defaults are tested, and `status` reports what was actually stopped.
+- Strict coverage is version-pinned: a new client version's new functional path is dropped and reported —
+  and one `rhyax allow` command unblocks it locally while the community register catches up.
+- Nothing client-side controls what a server does with data it legitimately receives.
+- Rhyax is not a sandbox: against a hostile client running with your own privileges, the honest defense is
+  isolation — run untrusted code in a qube or container without access to what matters. Within its scope,
+  enforcement is tamper-evident: the wrapper refuses an altered client binary, admin actions need an
+  interactive confirmation, the daemon refuses to start from a modified install, and its state is
+  hash-chained and verified by `status`.
+
+## The register and you
+
+New endpoints are discovered by users like you: the enforcer records unknown traffic as metadata only
+(host, path shape, method, status — no headers, values, bodies, IPs, or identifiers). `rhyax share`
+scrubs the paths (UUIDs, tokens, query strings removed), deduplicates, and writes a reviewable report
+plus ready-to-grade draft entries. **The tool sends nothing** — you review the exact files and submit
+the drafts to the register repo. Maintainers grade them; the next rule release neutralizes them for
+everyone.
+
+## Licence
+
+Apache-2.0. A project of **NorthSea-Sec Labs**.
+
+## Roadmap
+
+**Now**
+
+- CLI neutralizer: detect, block (strict default), status, observe, share, update, unblock
+- Register: 178 entries, graded, defaults measured against live clients
+- One-command install and activation
+
+**Next**
+
+- Desktop support verified
+- Public register repo; community submissions via `rhyax share`
+- PyPI release; installer live
+
+**Later**
+
+- Optional UI
+- Spoof defaults where scrubbing breaks features
+- More platforms, after Linux is solid

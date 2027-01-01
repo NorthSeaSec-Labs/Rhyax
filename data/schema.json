@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rhyax telemetry register — entry schema (normative entry schema)",
+  "type": "object",
+  "required": ["client", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "client": {
+      "enum": ["claude-code", "claude-desktop"]
+    },
+    "entries": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/entry"}
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "versions", "category", "classification", "action", "value",
+        "detail", "evidence_class", "grade", "provenance", "note", "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "versions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "category": {"enum": ["endpoint", "switch", "identifier"]},
+        "classification": {"enum": ["telemetry-only", "mixed", "functional", null]},
+        "action": {
+          "enum": [
+            "set-switch", "stub", "scrub-field", "spoof",
+            "block-host", "drop-path", "allow", "informational"
+          ]
+        },
+        "host": {
+          "description": "Required when category is endpoint; the host the path belongs to.",
+          "type": ["string", "null"],
+          "minLength": 1
+        },
+        "value": {"type": "string", "minLength": 1},
+        "detail": {"type": "string"},
+        "evidence_class": {
+          "enum": ["declared", "code-capability", "observed-access", "observed-transmission", "inferred"]
+        },
+        "grade": {"enum": ["A", "B", "C"]},
+        "provenance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "response_template": {
+          "description": "Captured minimal response for stub entries; null until captured from live traffic.",
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "properties": {
+            "status": {"type": "integer"},
+            "content_type": {"type": ["string", "null"]},
+            "body": {"type": ["string", "null"]}
+          }
+        },
+        "location": {
+          "description": "Where a scrub/spoof field lives: header name or JSON body path.",
+          "enum": ["header", "body", null]
+        },
+        "apply_mode": {
+          "description": "How a set-switch entry is applied: env var, launch flag, or settings file.",
+          "enum": ["env", "launch-flag", "settings-file", null]
+        },
+        "apply_path": {
+          "description": "Settings-file path for settings-file mode; null until confirmed on a live install.",
+          "type": ["string", "null"]
+        },
+        "apply_key": {
+          "description": "Key name inside the settings file, or the env var name for env mode.",
+          "type": ["string", "null"]
+        },
+        "apply_value": {
+          "description": "Value to set (string or boolean).",
+          "type": ["string", "boolean", "null"]
+        },
+        "note": {"type": "string"},
+        "status": {"enum": ["verified", "derived-pending"]}
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {"category": {"const": "endpoint"}},
+            "required": ["category"]
+          },
+          "then": {"required": ["host"]}
+        }
+      ]
+    }
+  }
+}

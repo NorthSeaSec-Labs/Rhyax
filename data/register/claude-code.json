@@ -1,0 +1,2586 @@
+{
+  "client": "claude-code",
+  "entries": [
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host api.anthropic.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "api.anthropic.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host claude.ai in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "claude.ai",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "claude.ai",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host statsig in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "statsig",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "statsig",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host growthbook in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "growthbook",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "growthbook",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host cdn.growthbook.io in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "cdn.growthbook.io",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "cdn.growthbook.io",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host sentry in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "sentry",
+      "note": "telemetry-only host per the researched channel map verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "sentry",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host datadoghq.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "datadoghq.com",
+      "note": "telemetry-only host per the researched channel map verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "datadoghq.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host http-intake.logs.us5.datadoghq.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "http-intake.logs.us5.datadoghq.com",
+      "note": "telemetry-only host per the researched channel map verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "http-intake.logs.us5.datadoghq.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "block-host",
+      "category": "endpoint",
+      "classification": "telemetry-only",
+      "detail": "Static marker for host browser-intake-us5.datadoghq.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "browser-intake-us5.datadoghq.com",
+      "note": "telemetry-only host per the researched channel map verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "browser-intake-us5.datadoghq.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for host claude.googleapis.com in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "claude.googleapis.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "claude.googleapis.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for path event_logging/v2/batch in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "1P telemetry event batch; stub template to be captured from live traffic; template captured from live 2.1.358 traffic (2027-01-01, counts neutralized) verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": {
+        "body": "{\"accepted_count\":0,\"rejected_count\":0}",
+        "content_type": "application/json",
+        "status": 200
+      },
+      "status": "verified",
+      "value": "event_logging/v2/batch",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Static marker for path /api/eval(?:-authed)?/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "GrowthBook eval; response carries feature flags \u2014 template must preserve the flag shape verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/eval(?:-authed)?/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/claude_cli/bootstrap in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/claude_cli/bootstrap",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path policy_limits in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "policy_limits",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path settings in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "settings",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path directory/server-urls in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "directory/server-urls",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path cowork/remote_devices in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "cowork/remote_devices",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /v1/messages in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/messages",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /v1/messages/cache_touch in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/messages/cache_touch",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/claude_code/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/claude_code/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/frame/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/frame/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/organizations/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/organizations/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/oauth/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/oauth/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /v1/environments/bridge in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/environments/bridge",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /api/model_selector/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/model_selector/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path /v1/messages/evaluate_safeguards in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/messages/evaluate_safeguards",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path claude_code_grove in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "claude_code_grove",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Static marker for path penguin_mode in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "penguin_mode",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id user id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "userID",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id machine id token",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "machineID",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id summon sid key",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "summonSidKey",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id remote control machine id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "remoteControlMachineId",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id io platform uuid",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "IOPlatformUUID",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id etc machine id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "machine-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id machine guid",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "MachineGuid",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id device id",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "device_id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id machine id underscore",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "machine_id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id growthbook client key",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "sdk-zAZezfDKGoZuXXKe",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id user email context",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "# userEmail",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id git status context",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "# gitStatus",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for id environment context",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "# Environment",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-anthropic-billing-header in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-anthropic-billing-header",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-wiggly-dove in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-wiggly-dove",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-sandy-plover in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-sandy-plover",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-cc-atis in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-cc-atis",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header OTEL_RESOURCE_INCLUDE_HOST in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "OTEL_RESOURCE_INCLUDE_HOST",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-prompt-id in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-prompt-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-request-class in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-request-class",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-session-id in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-session-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-agent-(?:id|type) in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-agent-(?:id|type)",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-prev-tool-durations in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-prev-tool-durations",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-own-history in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-own-history",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-cc-tender-quilt in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-cc-tender-quilt",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-code-managed-settings-checksum in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-code-managed-settings-checksum",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-claude-1p-request-class in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-claude-1p-request-class",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-client- in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-client-",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-dispatch-id in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-dispatch-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-cache-keepalive in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-cache-keepalive",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-anthropic-attachment-prefetch in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-anthropic-attachment-prefetch",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-anthropic-additional-protection in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-anthropic-additional-protection",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-mcp-client-capabilities in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-mcp-client-capabilities",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-workspace-id in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-workspace-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-profile-id in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-profile-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-organization-id in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-organization-id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header anthropic-sampling-declaration in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anthropic-sampling-declaration",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header X-Trusted-Device-Token in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "X-Trusted-Device-Token",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header claude-cli/ in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "claude-cli/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static marker for header x-app\\b in the artifact",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "x-app\\b",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag tengu prefix",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "tengu_",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag content hash",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "contentHash",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag check statsig feature gate legacy",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "checkStatsigFeatureGate_CACHED_MAY_BE_STALE",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag anti distillation",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "anti_distillation",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag reaction patterns",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "reaction_patterns",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static flag marker for flag cyber verification status",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "cyber-verification-status-2026-10-26",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check glistening lowercase",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "glistening",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check sift string",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "sift",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check asia shanghai",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "Asia/Shanghai",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Static identifier marker for device check asia urumqi",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "identifier; scrub/spoof default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static marker scan of official claude-code 2.1.358 artifact, sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 (2026-12-31); marker catalogue"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "Asia/Urumqi",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Random 256-bit per-install token (randomBytes(32) hex; 2.1.300 validates /^[0-9a-f]{64}$/ and overwrites invalid values), stored in ~/.claude.json. Sent raw and unhashed in model metadata.user_id.device_id, 1P user_id, GrowthBook id/deviceID, OTel user.id and plugin telemetry; survives logout and binary reinstall, reset by deleting/editing the config or changing CLAUDE_CONFIG_DIR.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 random 256-bit userID/device_id, 2.1.300 /^[0-9a-f]{64}$/ validation and overwrite",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures, 20 loopback runs linux-x64",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures, 4 runs macOS arm64, 448 events"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "userID \u2192 device_id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Second independent random 256-bit token, stored in ~/.claude.json. Sent only in error reports as host_name_redacted = slice(0,12) (12 hex); survives logout/reinstall with test-only reset.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 machineID second random 256-bit token, error-report host_name_redacted 12-hex",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures, 20 loopback runs linux-x64"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "machineID",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Random 256-bit HMAC key stored in ~/.claude.json (new in 2.1.300). Never sent: it is the local HMAC-SHA256(key, sessionId+slug)[:16] key for sid on /api/frame/comments/{slug}/{thread}/summon-status; survives logout.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 2.1.300 summonSidKey HMAC key, never transmitted",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 darwin-arm64 static and live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "summonSidKey",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Random UUID v4, CAS-persisted in ~/.claude.json (new in 2.1.300). Sent raw as machine_id in POST /v1/environments/bridge, which also sends machine_name = os.hostname(); 2.1.358 Remote Control strings list hostProfile, userTimezone and systemLocaleLanguage (not captured live); survives logout.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 2.1.300 remoteControlMachineId UUID v4, raw machine_id in POST /v1/environments/bridge",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 2.1.358 Remote Control strings hostProfile, userTimezone, systemLocaleLanguage",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "remoteControlMachineId",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "ECDSA P-256 keypair generated per account (new in 2.1.300), stored in ~/.claude/.device-keys.json (0600) or the credential store. Public key sent to POST /api/organizations/:orgUUID/cowork/remote_devices, signatures in bind_attestation; explicitly preserved across logout, software-held (not hardware-backed on Linux).",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 2.1.300 ECDSA P-256 device keypair, public key to POST /api/organizations/:orgUUID/cowork/remote_devices",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "Device keypair",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Server-issued identifiers stored in oauthAccount (env overrides in diskless mode). Sent in plaintext in model metadata, 1P auth, GrowthBook, Datadog tags and OTel; until logout, relinked on login.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 accountUuid/organizationUuid plaintext in model metadata, 1P auth, GrowthBook, Datadog tags, OTel",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 GrowthBook organizationUUID/accountUUID payload"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "accountUuid, organizationUuid",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Account PII stored in oauthAccount. Three transmission paths: # userEmail in model context (OAuth), OTel user.email when available, plugin telemetry only for userType=ant; the 1P external email field is empty/stub; until logout.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 # userEmail in every OAuth /v1/messages, live 2.1.358",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 userEmail in 1 of 2 requests, live 2.1.358",
+        "anthropics/claude-code issue #81138 (https://github.com/anthropics/claude-code/issues/81138) \u2014 email-in-context reports traced to 2026-04-19"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "emailAddress",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Per-session/per-turn identifiers kept in runtime memory. Sent in headers, metadata.user_id, telemetry and OTel; per session/turn.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 sessionId, cc_prompt_id, event_id, request IDs in headers, metadata.user_id, telemetry, OTel",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "sessionId, cc_prompt_id, event_id, request IDs",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "2.1.300 additions held in runtime memory. Sent in metadata.user_id for subagents/remote sessions, with a 512-byte cap that drops extras; per session.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 2.1.300 parent_session_id/tk additions in metadata.user_id",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "parent_session_id, tk",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Server-issued opaque token held in the credential store. Sent as X-Trusted-Device-Token on bridge/CCR calls, with enrollment display_name = \"Claude Code on <hostname> \u00b7 Linux\"; normally wiped on logout.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "identifier; scrub/spoof default established by measured testing",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 X-Trusted-Device-Token on bridge/CCR calls, 2.1.300 teardown",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "trustedDeviceToken",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "DISABLE_TELEMETRY",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Turns off 1P events telemetry (device_id, auth{account_uuid,organization_uuid}, session_id, model, env, process, additional_metadata, git tree-state counts, plugin/skill/MCP names); note DISABLE_TELEMETRY=0 still disables telemetry (truthiness). Documented limits: it cannot remove model metadata (device_id, account_uuid, session_id, cwd, Git context, email) from /v1/messages, and because flag fetch is tied to telemetry it also removes flag-gated features (/restart, model rows, /advisor, Remote Control, plugin sync, computer-use MCP) and ignores cached flags.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: API-key default full telemetry, 172 tengu_* events (~334 KB) in a two-turn session",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308: 1P stop predicate checks opt-out vars",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 telemetry batches, 448 events across 4 runs"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "DISABLE_TELEMETRY",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "DO_NOT_TRACK",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Turns off 1P events telemetry (same gate as DISABLE_TELEMETRY). Documented limit: it cannot remove model metadata (device_id, account_uuid, session_id, cwd, Git context, email) from /v1/messages.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308: 1P stop predicate checks DO_NOT_TRACK",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "DO_NOT_TRACK",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Disables non-essential 1P traffic, including 1P events telemetry. Documented limits: API key still sends policy_limits/settings, OAuth still sends GET /api/oauth/profile with Bearer, email still goes to the relay in /v1/messages, and model metadata (device_id, account_uuid, session_id, cwd, Git context, email) cannot be removed.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 still sends policy_limits/settings and OAuth GET /api/oauth/profile with Bearer; BYOK+API key gives 0 direct leaks",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "DISABLE_ERROR_REPORTING",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Turns off Datadog error tracking (kind, message \u22644k, stack \u226416k, fingerprint, host_name_redacted 12-hex machineID, OS major.minor, Bun/Node versions, model, \u226450 boolean flags, \u2264100 reports/process), which is otherwise off by default and documented as on for Pro/Max/Ultra on v2.1.198+ (first-party, not HIPAA/ZDR). Documented limit: it cannot remove model metadata (device_id, account_uuid, session_id, cwd, Git context, email) from /v1/messages.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "official docs (https://code.claude.com/docs/en/data-usage.md) \u2014 error reporting on for Pro/Max/Ultra v2.1.198+, first-party, not HIPAA/ZDR",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 error-reporting status",
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 host_name_redacted 12-hex machineID in error reports"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "DISABLE_ERROR_REPORTING",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "DISABLE_GROWTHBOOK",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Turns off the GrowthBook flag/experiment client, which is on with telemetry and sends attributes plus exposure rows over 1P. Documented limit: it cannot remove model metadata (device_id, account_uuid, session_id, cwd, Git context, email) from /v1/messages.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 captured 2.1.358 GrowthBook payload: id/deviceID/sessionId/platform/apiBaseUrlHost/organizationUUID/accountUUID",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: GrowthBook with plaintext apiBaseUrlHost on custom relay",
+        "ximing claude-code-source (https://github.com/ximing/claude-code-source/blob/main/articles/20-hidden-surface.md) \u2014 leaked 2.1.88 source: GrowthBook remoteEval:true, Statsig migration fallback"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "DISABLE_GROWTHBOOK",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "switch",
+      "classification": null,
+      "detail": "Enables user OTel export (operator OTEL_EXPORTER_OTLP_*), which is off unless this switch is set to 1. Documented limit: explicit CLAUDE_CODE_ENABLE_TELEMETRY=1 with OTLP re-opens the user's collector and can override disable switches.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented non-opt-out fact; informational",
+      "provenance": [
+        "official docs (https://code.claude.com/docs/en/monitoring-usage.md) \u2014 user OTel export off unless CLAUDE_CODE_ENABLE_TELEMETRY=1",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "CLAUDE_CODE_ENABLE_TELEMETRY",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "OTEL_RESOURCE_INCLUDE_HOST",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Opt-in (v2.1.326+) that adds host.name and the raw, unhashed OS machine ID to OTel resources; the default export keeps only host.arch and strips host.id/host.name. Docs, B1anYu and XMR agree on the opt-in, but no published live capture of the enabled path exists in the sources reviewed.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "official docs (https://code.claude.com/docs/en/monitoring-usage.md) \u2014 OTEL_RESOURCE_INCLUDE_HOST=1 adds host.name and raw OS machine ID",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 measured default OTel with no host.id",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 agrees on the opt-in"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "OTEL_RESOURCE_INCLUDE_HOST",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "set-switch",
+      "apply_key": "CLAUDE_CODE_DISABLE_FEATURE_FLAGS",
+      "apply_mode": "env",
+      "apply_path": null,
+      "apply_value": "1",
+      "category": "switch",
+      "classification": null,
+      "detail": "Separates flag-gated feature fetching from telemetry (2.1.319+). Because flag fetch is tied to telemetry, DISABLE_TELEMETRY removes flag-gated features (/restart, model rows, /advisor, Remote Control, plugin sync, computer-use MCP) and ignores cached flags; this switch separates the two.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented opt-out switch; side effects in detail",
+      "provenance": [
+        "official changelog (https://code.claude.com/docs/en/changelog.md) \u2014 CLAUDE_CODE_DISABLE_FEATURE_FLAGS added in 2.1.319+ to separate flag fetch from telemetry",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "CLAUDE_CODE_DISABLE_FEATURE_FLAGS",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "switch",
+      "classification": null,
+      "detail": "Sets a custom base URL, which routes model traffic but does not stop telemetry or metadata: 1P events target hard-coded api.anthropic.com and the control plane bypasses the custom base URL. Live 2.1.358: API key + custom relay still yields direct leaks (GrowthBook with plaintext apiBaseUrlHost, directory/server-urls, 294 KB 1P batch); OAuth + custom relay yields 9 direct leaks (8 with Bearer); model metadata is independent of all telemetry switches.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented non-opt-out fact; informational",
+      "provenance": [
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308: 1P stop predicate ignores custom ANTHROPIC_BASE_URL, events target hard-coded api.anthropic.com",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: API key + custom relay 3 direct leaks, OAuth + relay 9 direct leaks (8 with Bearer)",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358: GrowthBook apiBaseUrlHost 127.0.0.1:3512, tengu_api_success baseUrl 234b0aba172b"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "ANTHROPIC_BASE_URL",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "switch",
+      "classification": null,
+      "detail": "Operator-configured OTLP endpoint receiving user.id=device_id, user.account_uuid/account_id (default on), user.email when available, session.id (default on), host.id/host.name (opt-in) and prompts (redacted unless OTEL_LOG_* is set). Off unless CLAUDE_CODE_ENABLE_TELEMETRY=1; explicit enable can override disable switches.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "note": "documented non-opt-out fact; informational",
+      "provenance": [
+        "official docs (https://code.claude.com/docs/en/monitoring-usage.md) \u2014 user OTel via OTEL_EXPORTER_OTLP_*, off unless CLAUDE_CODE_ENABLE_TELEMETRY=1",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "OTEL_EXPORTER_OTLP_*",
+      "versions": [
+        "2.1.352",
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Model traffic (or ANTHROPIC_BASE_URL when set): metadata.user_id JSON (device_id, account_uuid, session_id; plus parent_session_id/tk in 2.1.300), headers (User-Agent claude-cli/<ver> (external, <entrypoint>), x-app, session/prompt/request-class/agent headers, x-cc-atis, anthropic-client-*, etc.), the system[0] billing line, and the full prompt/messages including cwd/Git/OS/shell/date and # userEmail. Always on; telemetry switches cannot remove it.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 2.1.308: billing block is the first line of system[0].text, cc_version/cc_entrypoint format",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: 22-key billing block, cch XXHash64 over request body",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358: billing block in system[0], model metadata independent of telemetry switches"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/messages?beta=true",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "First-party event batches: device_id, auth{account_uuid,organization_uuid}, session_id, model, env, process, additional_metadata, git tree-state counts, plugin/skill/MCP names. On for first-party auth; off via DISABLE_TELEMETRY/DO_NOT_TRACK/CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC or a non-first-party plane.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "1P telemetry event batch; stub template to be captured from live traffic; template captured from live 2.1.358 traffic (2027-01-01, counts neutralized) verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 172 tengu_* events (~334 KB) in one two-turn session",
+        "LiteLoaderCC What Does Claude Actually See? (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) \u2014 102 events in one startup/headless batch",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 448 events / 74 names / 554 distinct additional_metadata keys across four runs"
+      ],
+      "response_template": {
+        "body": "{\"accepted_count\":0,\"rejected_count\":0}",
+        "content_type": "application/json",
+        "status": 200
+      },
+      "status": "verified",
+      "value": "/api/event_logging/v2/batch",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Mirror of allow-listed 1P events (244 names in 2.1.300) plus userBucket; token unchanged 2.1.169\u21922.1.300. Off by default (tengu_log_datadog_events).",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 Datadog mirror, userBucket; token unchanged 2.1.169 to 2.1.300",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308 corroboration",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/v2/logs",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Error tracking: kind, message \u22644k, stack \u226416k, fingerprint, host_name_redacted (12-hex machineID), OS major.minor, Bun/Node versions, model, \u226450 boolean flags; \u2264100 reports/process. Off by default (tengu_orford_ness); docs: on for Pro/Max/Ultra on v2.1.198+, first-party, not HIPAA/ZDR.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "official docs (https://code.claude.com/docs/en/data-usage.md) \u2014 error tracking on for Pro/Max/Ultra v2.1.198+, first-party, not HIPAA/ZDR",
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 host_name_redacted 12-hex machineID, fingerprint, 50-or-fewer boolean flags",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 error-reporting status"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/v2/logs",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "GrowthBook flag/experiment client (key unchanged 2.1.169\u21922.1.300; 2.1.300 adds /api/eval-authed/<key> behind a default-false flag) receiving attributes (2.1.300 attributes per tengu-decoded; 2.1.358 payload captured by XMRhapsody0807) and sending exposure rows over 1P. On with telemetry; off via DISABLE_GROWTHBOOK.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "GrowthBook eval; response carries feature flags \u2014 template must preserve the flag shape verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 captured 2.1.358 payload: id/deviceID/sessionId/platform/apiBaseUrlHost/organizationUUID/accountUUID/userType/subscriptionType",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: GrowthBook with plaintext apiBaseUrlHost on custom relay",
+        "ximing claude-code-source (https://github.com/ximing/claude-code-source/blob/main/articles/20-hidden-surface.md) \u2014 leaked 2.1.88 source: GrowthBook remoteEval:true"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/eval/sdk-zAZezfDKGoZuXXKe",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "OTel metrics for API-console/Team/Enterprise orgs (with metrics_enabled). On when enabled by the org.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 ${BASE_API_URL}/api/claude_code/metrics with metrics_enabled, 2.1.300 teardown"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "${BASE_API_URL}/api/claude_code/metrics",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Settings/policy/account/profile/bootstrap endpoints: policy_limits, settings, claude_cli/bootstrap, oauth/profile, directory/server-urls, claude_code_grove, penguin_mode. On; bypasses custom base URL and some calls survive the strongest opt-outs (API key still sends policy_limits/settings, OAuth still sends /api/oauth/profile with Bearer).",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358: API key still sends policy_limits/settings; OAuth still sends GET /api/oauth/profile with Bearer",
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 static 2.1.308: control plane bypasses custom base URL",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "api.anthropic.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "Operator OTLP endpoint: user.id=device_id; user.account_uuid/account_id default on; user.email when available; session.id default on; host.id/host.name opt-in; prompts redacted unless OTEL_LOG_* is set. Off unless CLAUDE_CODE_ENABLE_TELEMETRY=1; explicit enable can override disable switches.",
+      "evidence_class": "code-capability",
+      "grade": "A",
+      "host": "api.anthropic.com",
+      "note": "functional per the researched channel map; never neutralized",
+      "provenance": [
+        "official docs (https://code.claude.com/docs/en/monitoring-usage.md) \u2014 user OTel export via OTEL_EXPORTER_OTLP_*, off unless CLAUDE_CODE_ENABLE_TELEMETRY=1",
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 captures",
+        "XMRhapsody0807 claude-code-fuckyou (https://github.com/XMRhapsody0807/claude-code-fuckyou/blob/main/README.md) \u2014 live 2.1.358 captures"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "OTEL_EXPORTER_OTLP_*",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "stub",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Hard-coded 1P endpoint carrying tengu_plugin_* / tengu_feature_* events with no free-text strings (2.1.300+). On with telemetry.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "1P telemetry event batch; stub template to be captured from live traffic; template captured from live 2.1.358 traffic (2027-01-01, counts neutralized) verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "wtfwhs/tengu-decoded (https://github.com/wtfwhs/tengu-decoded/blob/main/versions/2.1.300/device-fingerprinting.md) \u2014 tengu_plugin_* / tengu_feature_* events, no free-text strings, 2.1.300+ teardown"
+      ],
+      "response_template": {
+        "body": "{\"accepted_count\":0,\"rejected_count\":0}",
+        "content_type": "application/json",
+        "status": 200
+      },
+      "status": "verified",
+      "value": "/api/event_logging/v2/batch",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "endpoint",
+      "classification": "mixed",
+      "detail": "Preflight carrying only the requested hostname (blocklist check). On regardless of provider; skipWebFetchPreflight.",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "note": "mixed host; telemetry paths are neutralized per-entry verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "LiteLoaderCC Claude Code risk-control static analysis v2.1.308 (https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/claude-code-risk-control.md) \u2014 WebFetch preflight hostname-only blocklist check, skipWebFetchPreflight, static 2.1.308"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "api.anthropic.com",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change). Counts: 5,385 \u2192 5,206",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "flag-tengu-prefix",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "header-anthropic-client-family",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "header-anthropic-workspace-id",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "location": "header",
+      "note": "documented transmitted header; scrub default established by measured testing verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "header-x-claude-code-own-history",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change). Counts: 1,084 \u2192 1,060",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "version-diff record; informational verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "host-claude-ai",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "version-diff record; informational verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "host-downloads-claude-ai",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "version-diff record; informational verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "host-sentry",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "version-diff record; informational verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "path-control-plane-settings",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change).",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "version-diff record; informational verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "path-v1-environments-bridge",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "informational",
+      "category": "identifier",
+      "classification": null,
+      "detail": "Changed static dimension between claude-code 2.1.358 and 2.1.352 (version diff 2026-12-31, status unexplained-change). Counts: 3,687 \u2192 3,566",
+      "evidence_class": "code-capability",
+      "grade": "B",
+      "note": "verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "rhyax v0.1.0 static version diff of official claude-code artifacts: 2.1.358 sha256 b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5 vs 2.1.352 sha256 8bc94a846d365351c589c3e249b3c15de0f4fa7b17e32b903ad137d9cfdfa2fa (2026-12-31)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "tengu-token",
+      "versions": [
+        "2.1.352"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "identifier",
+      "classification": null,
+      "detail": "install identifier sent in model-request metadata; survives every official switch",
+      "evidence_class": "observed-transmission",
+      "grade": "A",
+      "location": "body",
+      "note": "install identifier sent in model-request metadata; survives every official switch verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 capture; LiteLoaderCC claude-risk-control-report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "metadata.user_id.device_id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "identifier",
+      "classification": null,
+      "detail": "account identifier sent in model-request metadata; survives every official switch",
+      "evidence_class": "observed-transmission",
+      "grade": "A",
+      "location": "body",
+      "note": "account identifier sent in model-request metadata; survives every official switch verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 capture; LiteLoaderCC claude-risk-control-report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "metadata.user_id.account_uuid",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "scrub-field",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "identifier",
+      "classification": null,
+      "detail": "session identifier sent in model-request metadata; survives every official switch",
+      "evidence_class": "observed-transmission",
+      "grade": "A",
+      "location": "body",
+      "note": "session identifier sent in model-request metadata; survives every official switch verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "B1anYu claude-telemetry-audit (https://github.com/B1anYu/claude-telemetry-audit/blob/main/README.md) \u2014 live 2.1.358 capture; LiteLoaderCC claude-risk-control-report (https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "metadata.user_id.session_id",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "startup auth check; functional \u2014 never neutralized",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode; observed live, verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "live observation 20270101T172005Z: live 2.1.358 OAuth client, GET /api/oauth/profile -> 200 (enforce run, forwarded)"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/oauth/profile",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "auth + organizations/plugins (prefix)",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "live observation 20270101T172005Z/173111Z: live 2.1.358 OAuth client"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/oauth/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "MCP tool discovery",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "live observation 20270101T172005Z/173111Z: live 2.1.358 OAuth client"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/mcp_servers",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "model inference; identifiers inside are scrub territory",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "live observation 20270101T172005Z/173111Z: live 2.1.358 OAuth client"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/messages",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "MCP tool traffic (prefix)",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "mcp-proxy.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "live observation 20270101T172005Z/173111Z: live 2.1.358 OAuth client"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/v1/mcp/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "update checks (functional; disableAutoUpdates turns the client's use off)",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "downloads.claude.ai",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "live observation 20270101T172005Z/173111Z: live 2.1.358 OAuth client"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "control plane (researched functional)",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "researched channel map: control plane is functional"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/policy_limits",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "control plane (researched functional)",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "researched channel map: control plane is functional"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/settings",
+      "versions": [
+        "2.1.358"
+      ]
+    },
+    {
+      "action": "allow",
+      "apply_key": null,
+      "apply_mode": null,
+      "apply_path": null,
+      "apply_value": null,
+      "category": "endpoint",
+      "classification": "functional",
+      "detail": "control plane (researched functional)",
+      "evidence_class": "observed-access",
+      "grade": "B",
+      "host": "api.anthropic.com",
+      "location": null,
+      "note": "functional allow rule for strict mode verified 2027-01-01 (measured in isolated testing)",
+      "provenance": [
+        "researched channel map: control plane is functional"
+      ],
+      "response_template": null,
+      "status": "verified",
+      "value": "/api/bootstrap",
+      "versions": [
+        "2.1.358"
+      ]
+    }
+  ]
+}
