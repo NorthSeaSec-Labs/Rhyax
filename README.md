@@ -40,12 +40,19 @@ Every rule carries its evidence: per-entry public provenance, corroboration grad
 state. The register is a labelling aid and enforcement source, never a guess: a missing entry means
 dropped-and-reported, not silently allowed.
 
+It also looks for what is hiding in plain sight: `rhyax check` resolves every register host and flags
+**CNAME cloaking** — a first-party-looking hostname silently pointing at a third party (the trick that
+hid the Sift beacon: `s-cdn.anthropic.com` → `b-0.hexagon-cdn.com`). Flag-not-block: it ranks suspicion
+for review, it never blocks by itself.
+
 ## Check and revert
 
 ```bash
 rhyax status                          # live counters: blocked / scrubbed / stubbed / forwarded / leaked
 rhyax observe --client claude-code    # watch a session through the enforcer
 rhyax allow --host H --path /p        # unblock a dropped path locally (discovery still reports it)
+rhyax check                           # resolve register hosts; flag CNAME cloaks
+rhyax cache-report                    # opt-in: sanitized receipts of what your client actually sent
 rhyax share                           # prepare a sanitized report of unknown endpoints
 rhyax update --from <url>             # fetch newer register data (checksum-verified, atomic)
 rhyax unblock --client claude-code    # full teardown: daemon, wrapper, hosts, shell changes
@@ -89,10 +96,10 @@ rhyax share                         # sanitized report of unknown endpoints your
 ```
 
 For the rare versions that were unpublished or altered, a **version number and sha256** is all we need
-to spot the gap. A cache-forensics module is on the roadmap: it is **opt-in** (run only when you invoke
-it) and recovers only the **request URLs** your client contacted — never your keys, never message
-bodies — scrubs identifiers before writing anything, has no network code path, and the report it writes
-is yours; sharing it is your decision.
+to spot the gap. `rhyax cache-report` is the receipt-keeper: **opt-in**, it reads only the request
+records your client left in its own local state (the session log's request-route entries — not your
+keys, never message bodies), scrubs every identifier before writing anything, has no network code path,
+and the report it writes is yours; sharing it is your decision.
 
 ## Licence
 
@@ -107,12 +114,12 @@ LICENSE, §2). Independent users are explicitly unaffected — the exclusions ta
 **Now**
 
 - CLI neutralizer: detect, block (strict default), status, observe, share, update, unblock
+- Proactive detectors: `rhyax check` (CNAME cloaks), `rhyax cache-report` (opt-in receipts)
 - Register: 178 entries, graded, defaults measured against live clients
 - One-command install and activation
 
 **Next**
 
-- Cache forensics: sanitized extractor of what your client actually contacted
 - `rhyax collect` — scan old binaries, build the per-version record
 - Desktop support verified
 - Public register repo; community submissions via `rhyax share`
