@@ -7,6 +7,9 @@ on your machine, stops their telemetry using a community-maintained register of 
 and reports anything the register doesn't know yet. Default posture is **strict**: only explicitly allowed
 functional traffic passes; everything else is neutralized or dropped and recorded.
 
+It is also an evidence project: every rule carries its proof, every measurement is hash-pinned, and the
+findings are open so researchers and lawmakers can cite them.
+
 ## Install and activate
 
 ```bash
@@ -70,6 +73,26 @@ plus ready-to-grade draft entries. **The tool sends nothing** — you review the
 the drafts to the register repo. Maintainers grade them; the next rule release neutralizes them for
 everyone.
 
+## Old Claude versions are evidence
+
+Claude's telemetry surface has changed dramatically across versions, and channels have appeared and
+vanished with zero release notes — Sift beacons, device-fingerprinting components, device checks. The
+only record of what each build actually did is the build itself. If you have old Claude Code or Claude
+Desktop installers or binaries lying around — in VM drawers, old machines, backups — **do not delete
+them.**
+
+What helps most:
+
+```bash
+sha256sum /path/to/old/claude-*     # keep the binary, note its version and hash
+```
+
+Share the **version number and the sha256** (a comment, an issue, or through the register repo) — never
+re-upload Anthropic's binaries anywhere. For versions still on official feeds, the hash alone lets us
+fetch and trace them; for versions that have vanished, your copy is the only record that survives, and a
+local scan report (a `rhyax collect` command is on the roadmap) is how it gets analyzed without leaving
+your machine.
+
 ## Licence
 
 Apache-2.0. A project of **NorthSea-Sec Labs**.
@@ -84,8 +107,10 @@ Apache-2.0. A project of **NorthSea-Sec Labs**.
 
 **Next**
 
+- Evidence archive: `rhyax collect` — scan old binaries, build the per-version record
 - Desktop support verified
 - Public register repo; community submissions via `rhyax share`
+- Evidence dockets: hash-pinned findings packages for researchers and lawmakers
 - PyPI release; installer live
 
 **Later**
