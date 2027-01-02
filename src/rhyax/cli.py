@@ -27,6 +27,12 @@ from rhyax.apply import (
     write_launcher,
 )
 from rhyax.ca import generate_ca
+from rhyax.cacheforensics import (
+    extract_urls,
+    iter_state_records,
+    report as cache_url_report,
+    state_report,
+)
 from rhyax.daemon import (
     DAEMON_DIR,
     SYSTEM_DIR,
@@ -685,6 +691,43 @@ def _cmd_share(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_cache_report(args: argparse.Namespace) -> int:
+    """Opt-in: collect sanitized local evidence of what the client sent."""
+    print(
+        "rhyax cache-report: opt-in evidence collection. Reads ONLY request records and URLs "
+        "your client left locally; never keys, message bodies, or POST payloads. Identifiers "
+        "are scrubbed. Nothing is sent — the report is written for you, sharing is your decision.",
+        file=sys.stderr,
+    )
+    http_cache: dict[str, Any] | None = None
+    cache_dir = getattr(args, "cache_dir", None)
+    if cache_dir is not None:
+        cache_path = Path(cache_dir).expanduser()
+        if cache_path.is_dir():
+            rules = _load_rules(
+                argparse.Namespace(
+                    rules=getattr(args, "rules", None),
+                    data_dir=getattr(args, "data_dir", None),
+                )
+            )
+            urls, _skipped = extract_urls(str(cache_path))
+            http_cache = cache_url_report(urls, rules.hosts_watch)
+    state_dir = Path(getattr(args, "state_dir", Path.home() / ".claude")).expanduser()
+    records = iter_state_records(str(state_dir))
+    state = state_report(records) if records else {"records": 0}
+    report_payload: dict[str, Any] = {"state": state, "http_cache": http_cache}
+    report_path = Path.home() / ".config" / "rhyax" / "cache-report.json"
+    report_path.parent.mkdir(parents=True, exist_ok=True)
+    report_path.write_text(json.dumps(report_payload, indent=2, sort_keys=True) + "\n")
+    summary = {
+        "state": state,
+        "http_cache": http_cache,
+        "report_file": str(report_path),
+    }
+    print(json.dumps(summary, sort_keys=True, ensure_ascii=False, separators=(",", ":")))
+    return 0
+
+
 def _cmd_allow(args: argparse.Namespace) -> int:
     """Add/remove/list local allow rules (strict failure-mode fix)."""
     if _system_daemon_active() and os.geteuid() != 0:
@@ -995,6 +1038,24 @@ def build_parser() -> argparse.ArgumentParser:
         help="where the report and drafts are written (default: %(default)s)",
     )
     share.set_defaults(func=_cmd_share)
+
+    cache_report = subparsers.add_parser(
+        "cache-report",
+        help="opt-in: collect sanitized local evidence of what your client sent",
+    )
+    cache_report.add_argument(
+        "--state-dir",
+        type=Path,
+        default=Path.home() / ".claude",
+        help="client state directory (default: %(default)s)",
+    )
+    cache_report.add_argument(
+        "--cache-dir",
+        type=Path,
+        default=None,
+        help="Chromium blockfile HTTP cache directory to inspect (optional)",
+    )
+    cache_report.set_defaults(func=_cmd_cache_report)
 
     allow = subparsers.add_parser(
         "allow",
