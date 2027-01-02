@@ -7,11 +7,12 @@ URL) inline or at a ``long_key`` address. Only the index table and the keys are
 read; response bodies and headers are never touched.
 
 No network access: stdlib plus ``rhyax.share.sanitise_path`` for reporting.
+
+State reporting is privacy-hardened; records are shape-only: field names and type markers, never content values.
 """
 
 from __future__ import annotations
 
-import copy
 import json
 import re
 import struct
@@ -280,7 +281,6 @@ _UUID_RE = re.compile(
     r"[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}"
 )
 _TOKEN_RE = re.compile(r"[A-Za-z0-9_-]{24,}")
-_SENSITIVE_KEYS = frozenset({"accountUuid", "organizationUuid", "sessionId"})
 
 
 def iter_state_records(state_dir: str) -> list[dict]:
@@ -345,28 +345,35 @@ def _scrub_text(value: str) -> str:
     return _TOKEN_RE.sub("<id>", cleaned)
 
 
-def _scrub_inplace(value: Any) -> Any:
+def _shape_value(value: Any) -> Any:
+    """Project a value onto its type marker, recursively for dicts."""
+    if value is None:
+        return "<null>"
+    if isinstance(value, bool):
+        return "<bool>"
+    if isinstance(value, (int, float)):
+        return "<number>"
     if isinstance(value, str):
-        return _scrub_text(value)
-    if isinstance(value, dict):
-        for key in list(value):
-            if key in _SENSITIVE_KEYS:
-                value[key] = "<uuid>"
-            else:
-                value[key] = _scrub_inplace(value[key])
-        return value
+        return "<string>"
     if isinstance(value, list):
-        for index, item in enumerate(value):
-            value[index] = _scrub_inplace(item)
-        return value
-    if isinstance(value, tuple):
-        return tuple(_scrub_inplace(item) for item in value)
-    return value
+        return f"<list:{len(value)}>"
+    if isinstance(value, dict):
+        return {key: _shape_value(item) for key, item in value.items()}
+    return f"<{type(value).__name__}>"
 
 
 def scrub_record(record: dict) -> dict:
-    """Return a deep-copied record with identifiers replaced by placeholders."""
-    return _scrub_inplace(copy.deepcopy(record))
+    """Return a shape-only projection: field names and type markers only."""
+    projected: dict[str, Any] = {}
+    for key, value in record.items():
+        if key in ("type", "_source"):
+            if isinstance(value, str):
+                projected[key] = _scrub_text(value)
+            else:
+                projected[key] = _shape_value(value)
+        else:
+            projected[key] = _shape_value(value)
+    return projected
 
 
 def state_report(records: list[dict]) -> dict:

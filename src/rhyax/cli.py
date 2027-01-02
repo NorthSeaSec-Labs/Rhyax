@@ -58,6 +58,7 @@ from rhyax.localrules import add as local_allow_add
 from rhyax.localrules import as_register_rules, load as local_rules_load
 from rhyax.localrules import remove as local_allow_remove
 from rhyax.nftblock import blocklist_installed, remove_blocklist
+from rhyax.render import render_cache_report, render_check, render_share, write_text
 from rhyax.rules import RuleSet, resolve_paths
 from rhyax.share import build_report, collect_unknown, draft_entries
 from rhyax.update import fetch_update
@@ -242,16 +243,20 @@ def _cmd_check(args: argparse.Namespace) -> int:
             unresolved.append(entry)
         else:
             ok += 1
-    _print_json(
-        {
-            "tool": f"rhyax {__version__}",
-            "checked": len(rules.hosts_watch),
-            "cloaked": cloaked,
-            "neutral": neutral,
-            "unresolved": unresolved,
-            "ok": ok,
-        }
+    report = {
+        "tool": f"rhyax {__version__}",
+        "checked": len(rules.hosts_watch),
+        "cloaked": cloaked,
+        "neutral": neutral,
+        "unresolved": unresolved,
+        "ok": ok,
+    }
+    report_txt = write_text(
+        Path.home() / ".config" / "rhyax" / "check-report.txt",
+        render_check(report),
     )
+    report["report_txt"] = str(report_txt)
+    _print_json(report)
     return 0
 
 
@@ -676,9 +681,14 @@ def _cmd_share(args: argparse.Namespace) -> int:
     drafts_path = out_dir / f"drafts-{report['report_id']}.json"
     report_path.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
     drafts_path.write_text(json.dumps(drafts, indent=2, sort_keys=True) + "\n")
+    report_txt = write_text(
+        out_dir / f"share-{report['report_id']}.txt",
+        render_share(report),
+    )
     _print_json(
         {
             "report": str(report_path),
+            "report_txt": str(report_txt),
             "draft_entries": str(drafts_path),
             "unknown_flows": len(flows),
             "contains": report["contains"],
@@ -724,6 +734,11 @@ def _cmd_cache_report(args: argparse.Namespace) -> int:
         "http_cache": http_cache,
         "report_file": str(report_path),
     }
+    report_txt = write_text(
+        report_path.parent / "cache-report.txt",
+        render_cache_report(summary),
+    )
+    summary["report_txt"] = str(report_txt)
     print(json.dumps(summary, sort_keys=True, ensure_ascii=False, separators=(",", ":")))
     return 0
 
