@@ -43,16 +43,18 @@
       "action": "informational",
       "category": "endpoint",
       "classification": "mixed",
-      "detail": "Static marker for host s-cdn.anthropic.com in the artifact",
-      "evidence_class": "code-capability",
-      "grade": "B",
+      "detail": "Serves product CDN assets AND the Sift beacon script; CNAME b-0.hexagon-cdn.com (Sift ingest). Beacon payload ~79 params incl. chat titles, account UUID, hardware details, timestamps, chat URLs (multi-source, 2027-01-01).",
+      "evidence_class": "observed-transmission",
+      "grade": "A",
       "host": "s-cdn.anthropic.com",
-      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "note": "mixed host: product assets + Sift beacon. Exact beacon path not yet pinned — stub/asset-allow rules pending harness capture; strict mode currently drops all s-cdn traffic.",
       "provenance": [
-        "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
+        "ZeroTB live probe 2027-01-01 (s-cdn.anthropic.com CNAME b-0.hexagon-cdn.com serves Sift script)",
+        "DiffVibe 2027-01-02 (79-param beacon still firing on /chat/*, prod code 2026-12-31)",
+        "LiteLoaderCC claude-risk-control-report 2026-12-30 (siftBeaconK… config in 20.10192.x ion-dist.asar)"
       ],
       "response_template": null,
-      "status": "derived-pending",
+      "status": "verified",
       "value": "s-cdn.anthropic.com",
       "versions": [
         "20.10192.1"
@@ -142,7 +144,7 @@
       "evidence_class": "code-capability",
       "grade": "B",
       "host": "hexagon-cdn.com",
-      "note": "telemetry-only host per the researched channel map",
+      "note": "telemetry-only host per the researched channel map Sift ingest; s-cdn.anthropic.com CNAMEs here (verified live 2027-01-01).",
       "provenance": [
         "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
       ],
@@ -161,7 +163,7 @@
       "evidence_class": "code-capability",
       "grade": "B",
       "host": "hexagon-analytics.com",
-      "note": "telemetry-only host per the researched channel map",
+      "note": "telemetry-only host per the researched channel map Sift ingest; s-cdn.anthropic.com CNAMEs here (verified live 2027-01-01).",
       "provenance": [
         "rhyax v0.1.0 static marker scan of official claude-desktop 20.10192.1 artifact, sha256 0c9cffaaa1a3d0f8e52b950351eeb9338f110a67ebf2a2dfedb017aed05a2b61 (2026-12-31); marker catalogue"
       ],
@@ -674,10 +676,10 @@
       "grade": "B",
       "note": "identifier; scrub/spoof default established by measured testing",
       "provenance": [
-        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 AES-256-GCM payload, 153-query/136-field offline run, 26-check capture",
-        "Objective-See (https://objective-see.org/blog/blog_0x8B.html) \u2014 macOS 37 server-selected fields",
-        "Sulat (https://news.sulat.com/2026/12/28/claude-desktop-device-check/) \u2014 umber-finch.bin in official Linux releases from 15 December",
-        "Anthropic Help Center (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) \u2014 removal in stable 20.3155.2"
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) — AES-256-GCM payload, 153-query/136-field offline run, 26-check capture",
+        "Objective-See (https://objective-see.org/blog/blog_0x8B.html) — macOS 37 server-selected fields",
+        "Sulat (https://news.sulat.com/2026/12/28/claude-desktop-device-check/) — umber-finch.bin in official Linux releases from 15 December",
+        "Anthropic Help Center (https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) — removal in stable 20.3155.2"
       ],
       "response_template": null,
       "status": "derived-pending",
@@ -695,8 +697,8 @@
       "grade": "B",
       "note": "identifier; scrub/spoof default established by measured testing",
       "provenance": [
-        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 Glistening Summit in ion-dist.asar, SendBrowserReport ask/send, WebGL/canvas collection, gated off in 20.3155.2",
-        "Sulat (https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) \u2014 run-decision always answers no; Glistening timeline/gate"
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) — Glistening Summit in ion-dist.asar, SendBrowserReport ask/send, WebGL/canvas collection, gated off in 20.3155.2",
+        "Sulat (https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) — run-decision always answers no; Glistening timeline/gate"
       ],
       "response_template": null,
       "status": "derived-pending",
@@ -714,10 +716,10 @@
       "grade": "B",
       "note": "identifier; scrub/spoof default established by measured testing",
       "provenance": [
-        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 s.js v122 beacon mechanics, 85 possible keys, sift_browser_script_kill_switch",
-        "Kaamel (https://www.kaamel.com/blog/en-claude-desktop-privacy-audit) \u2014 script loaded at most launches before sign-in, account ID on Free and Team, kept sending after an in-app opt-out",
-        "IT\u4e4b\u5bb6 via c114 (https://www.c114.net.cn/industry/164784.html) \u2014 79-parameter GIF beacon log",
-        "X @gocacheme (https://x.com/gocacheme/status/2138095993614954539) \u2014 77 nonempty parameters, 28 Dec"
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) — s.js v122 beacon mechanics, 85 possible keys, sift_browser_script_kill_switch",
+        "Kaamel (https://www.kaamel.com/blog/en-claude-desktop-privacy-audit) — script loaded at most launches before sign-in, account ID on Free and Team, kept sending after an in-app opt-out",
+        "IT之家 via c114 (https://www.c114.net.cn/industry/164784.html) — 79-parameter GIF beacon log",
+        "X @gocacheme (https://x.com/gocacheme/status/2138095993614954539) — 77 nonempty parameters, 28 Dec"
       ],
       "response_template": null,
       "status": "derived-pending",
@@ -736,9 +738,9 @@
       "host": "api.anthropic.com",
       "note": "functional per the researched channel map; never neutralized",
       "provenance": [
-        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 two-POST ask/send protocol, v-whitelist collection, Glistening browser_report reuse",
-        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 macOS 20.3155.1 gating (1p mode, gate 4002574122, !disableEssentialTelemetry, signed-in account/org, non-HIPAA), triggers",
-        "Sulat (https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) \u2014 Glistening gate off, absent from 20.10192.0+"
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) — two-POST ask/send protocol, v-whitelist collection, Glistening browser_report reuse",
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) — macOS 20.3155.1 gating (1p mode, gate 4002574122, !disableEssentialTelemetry, signed-in account/org, non-HIPAA), triggers",
+        "Sulat (https://news.sulat.com/2026/12/29/anthropic-device-check-explained/) — Glistening gate off, absent from 20.10192.0+"
       ],
       "response_template": null,
       "status": "derived-pending",
@@ -752,18 +754,18 @@
       "category": "endpoint",
       "classification": "mixed",
       "detail": "Configured as siftCdnHost in the latest ion-dist.asar, allowlisted in app.asar, and CNAME'd to b-0.hexagon-cdn.com; _trackPageview requests https://s-cdn.anthropic.com/images/<random>.gif?<query>&z=z via new Image(1,1), returning a 1x1 GIF. Observed populated parameter counts: 79 on a macOS 20.3155.1 login page (HTTP 200 image/gif, GIF89a 43 B), 77 (@gocacheme, 28 Dec) and 78 six seconds before a prompt (@kimmonismus, macOS 20.10192.1, including audio/GPU fingerprints).",
-      "evidence_class": "code-capability",
-      "grade": "B",
+      "evidence_class": "observed-transmission",
+      "grade": "A",
       "host": "s-cdn.anthropic.com",
-      "note": "mixed host; telemetry paths are neutralized per-entry",
+      "note": "beacon path pinned: /images/<random>.gif?<query>&z=z (1x1 GIF, 43 B GIF89a, HTTP 200 image/gif). Stub rule needs query-param matching (z=z discriminator) — the engine currently matches paths only; asset-allow vs beacon discrimination pending that or the harness capture.",
       "provenance": [
-        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 siftCdnHost config, app.asar allowlist, CNAME to b-0.hexagon-cdn.com, GIF beacon mechanics",
-        "IT\u4e4b\u5bb6 via c114 (https://www.c114.net.cn/industry/164784.html) \u2014 79-parameter GIF beacon on a macOS 20.3155.1 login page",
-        "X @gocacheme (https://x.com/gocacheme/status/2138095993614954539) \u2014 77 nonempty parameters, 28 Dec",
-        "X @kimmonismus (https://x.com/kimmonismus/status/2138187152961703945) \u2014 78 parameters six seconds before a prompt, audio/GPU fingerprints"
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) — siftCdnHost config, app.asar allowlist, CNAME to b-0.hexagon-cdn.com, GIF beacon mechanics",
+        "IT之家 via c114 (https://www.c114.net.cn/industry/164784.html) — 79-parameter GIF beacon on a macOS 20.3155.1 login page",
+        "X @gocacheme (https://x.com/gocacheme/status/2138095993614954539) — 77 nonempty parameters, 28 Dec",
+        "X @kimmonismus (https://x.com/kimmonismus/status/2138187152961703945) — 78 parameters six seconds before a prompt, audio/GPU fingerprints"
       ],
       "response_template": null,
-      "status": "derived-pending",
+      "status": "verified",
       "value": "s-cdn.anthropic.com",
       "versions": [
         "20.10192.1"
@@ -778,8 +780,8 @@
       "grade": "B",
       "note": "documented non-opt-out fact; informational",
       "provenance": [
-        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 gating requires !disableEssentialTelemetry; separate channel from analytics/GPC consent",
-        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) \u2014 errors/crashes channel governed by disableEssentialTelemetry"
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) — gating requires !disableEssentialTelemetry; separate channel from analytics/GPC consent",
+        "LiteLoaderCC (https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md) — errors/crashes channel governed by disableEssentialTelemetry"
       ],
       "response_template": null,
       "status": "derived-pending",
@@ -799,7 +801,7 @@
       "host": "api.anthropic.com",
       "note": "functional per the researched channel map; never neutralized",
       "provenance": [
-        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 auto-update endpoint sends ant-did, version, OS; only disableAutoUpdates control"
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) — auto-update endpoint sends ant-did, version, OS; only disableAutoUpdates control"
       ],
       "response_template": null,
       "status": "derived-pending",
@@ -817,8 +819,8 @@
       "grade": "B",
       "note": "third-party listing record; informational",
       "provenance": [
-        "Kaamel (https://www.kaamel.com/blog/en-claude-desktop-privacy-audit) \u2014 Datadog on login page, ad pixels (8 pixels/7 vendors, _fbp/_gcl_au, Google Ads email hash), Marketing switch EU/UK default off",
-        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) \u2014 errors/crashes moved from sentry.io to claude.ai/api/landfill/desktop/v1 in 20.3155.1"
+        "Kaamel (https://www.kaamel.com/blog/en-claude-desktop-privacy-audit) — Datadog on login page, ad pixels (8 pixels/7 vendors, _fbp/_gcl_au, Google Ads email hash), Marketing switch EU/UK default off",
+        "B1anYu (https://raw.githubusercontent.com/B1anYu/claude-telemetry-audit/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md) — errors/crashes moved from sentry.io to claude.ai/api/landfill/desktop/v1 in 20.3155.1"
       ],
       "response_template": null,
       "status": "derived-pending",
