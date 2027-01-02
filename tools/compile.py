@@ -100,6 +100,10 @@ def compile_rules(data_dir: Path, data_version: str) -> dict[str, Any]:
         {e["value"] for client, e in entries
          if e["action"] == "block-host"}
     )
+    hosts_watch = sorted(
+        {e["host"] for _client, e in entries
+         if isinstance(e.get("host"), str) and e["host"]}
+    )
     path_rules = [
         {
             "client": client,
@@ -176,6 +180,7 @@ def compile_rules(data_dir: Path, data_version: str) -> dict[str, Any]:
         "schema_version": SCHEMA_VERSION,
         "data_version": data_version,
         "hosts_blocklist": hosts_blocklist,
+        "hosts_watch": hosts_watch,
         "path_rules": path_rules,
         "allow_rules": allow_rules,
         "switches": switches,

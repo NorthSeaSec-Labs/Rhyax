@@ -40,6 +40,7 @@ from rhyax.daemon import (
     system_paths,
 )
 from rhyax.detect import DetectedClient, discover, version_candidates
+from rhyax.dnscheck import cloak_verdict, query_dns, resolve_chain
 from rhyax.enforce import EnforcingProxy
 from rhyax.integrity import (
     chain_append,
@@ -208,6 +209,41 @@ def _cmd_status(args: argparse.Namespace) -> int:
                 "state_chain": verify_chain(daemon_paths()["chain"]),
             },
             "clients": clients,
+        }
+    )
+    return 0
+
+
+def _cmd_check(args: argparse.Namespace) -> int:
+    """Resolve watched hosts and report CNAME-cloak verdicts."""
+    rules = _load_rules(args)
+    cloaked: list[dict[str, Any]] = []
+    neutral: list[dict[str, Any]] = []
+    unresolved: list[dict[str, Any]] = []
+    ok = 0
+    for host in rules.hosts_watch:
+        chain = resolve_chain(host)
+        if query_dns(host) is None:
+            verdict = "unresolved"
+        else:
+            verdict = cloak_verdict(host, chain)
+        entry = {"host": host, "chain": chain, "verdict": verdict}
+        if verdict == "cloaked":
+            cloaked.append(entry)
+        elif verdict == "neutral-cdn":
+            neutral.append(entry)
+        elif verdict == "unresolved":
+            unresolved.append(entry)
+        else:
+            ok += 1
+    _print_json(
+        {
+            "tool": f"rhyax {__version__}",
+            "checked": len(rules.hosts_watch),
+            "cloaked": cloaked,
+            "neutral": neutral,
+            "unresolved": unresolved,
+            "ok": ok,
         }
     )
     return 0
@@ -838,6 +874,11 @@ def build_parser() -> argparse.ArgumentParser:
     detect.set_defaults(func=_cmd_detect)
     status = subparsers.add_parser("status", help="verified rules and neutralization plan")
     status.set_defaults(func=_cmd_status)
+
+    check = subparsers.add_parser(
+        "check", help="resolve register hosts and report CNAME-cloak verdicts"
+    )
+    check.set_defaults(func=_cmd_check)
 
     block = subparsers.add_parser(
         "block", help="apply switches via wrapper launcher and write the hosts blocklist"

@@ -26,6 +26,7 @@ class RuleSet:
     data_version: str
     sha256: str
     hosts_blocklist: tuple[str, ...]
+    hosts_watch: tuple[str, ...]
     path_rules: tuple[dict[str, Any], ...]
     allow_rules: tuple[dict[str, Any], ...]
     switches: tuple[dict[str, Any], ...]
@@ -74,6 +75,7 @@ def load_rules(rules_path: Path, manifest_path: Path) -> RuleSet:
         data_version=data_version,
         sha256=actual,
         hosts_blocklist=tuple(rules.get("hosts_blocklist", ())),
+        hosts_watch=tuple(rules.get("hosts_watch", ())),
         path_rules=tuple(rules.get("path_rules", ())),
         allow_rules=tuple(rules.get("allow_rules", ())),
         switches=tuple(rules.get("switches", ())),
