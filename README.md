@@ -13,18 +13,15 @@ findings are open so researchers and lawmakers can cite them.
 ## Install and activate
 
 ```bash
-curl -fsSL <distribution-url>/tools/install.sh | sh
-```
-
-One command: fetches the wheel, installs it, detects your client, starts the enforcement daemon, and
-patches your shell so every `claude` session runs protected. Or manually:
-
-```bash
-pipx install rhyax        # or: uv tool install rhyax
+git clone https://github.com/NorthSeaSec-Labs/Rhyax && cd Rhyax
+pipx install .            # or: uv tool install .
 rhyax block --client claude-code
 ```
 
-Open a new shell. Code in Claude as usual — the client works, its telemetry does not.
+Install from source: clone the repository, then `pipx install .` (or `uv tool
+install .`) builds and installs the tool from the clone. Then activate
+enforcement, open a new shell, and code in Claude as usual — the client works,
+its telemetry does not.
 
 ## What it does
 
@@ -116,7 +113,6 @@ LICENSE, §2). Independent users are explicitly unaffected — the exclusions ta
 - CLI neutralizer: detect, block (strict default), status, observe, share, update, unblock
 - Proactive detectors: `rhyax check` (CNAME cloaks), `rhyax cache-report` (opt-in receipts)
 - Register: 178 entries, graded, defaults measured against live clients
-- One-command install and activation
 
 **Next**
 
@@ -124,7 +120,7 @@ LICENSE, §2). Independent users are explicitly unaffected — the exclusions ta
 - Desktop support verified
 - Public register repo; community submissions via `rhyax share`
 - Evidence dockets: hash-pinned findings packages for researchers and lawmakers
-- PyPI release; installer live
+- PyPI release; one-command install and activation
 
 **Later**
 
