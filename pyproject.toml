@@ -3,7 +3,7 @@ name = "rhyax"
 version = "0.1.0"
 description = "Detect and neutralize Claude client telemetry on Linux"
 requires-python = ">=3.11"
-license = { text = "Apache-2.0" }
+license = { text = "MIT + No Capture License (MITNC-1.1)" }
 dependencies = []
 
 [project.scripts]

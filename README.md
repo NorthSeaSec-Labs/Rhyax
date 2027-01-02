@@ -96,7 +96,11 @@ is yours; sharing it is your decision.
 
 ## Licence
 
-Apache-2.0. A project of **NorthSea-Sec Labs**.
+MIT + No Capture (MITNC-1.1). A project of **NorthSea-Sec Labs**.
+
+Everyone may use, copy, modify, and distribute this project — except Excluded Parties: entities whose
+models block or degrade lawful research for the public while keeping a privileged internal version (see
+LICENSE, §2). Independent users are explicitly unaffected — the exclusions target the company, never you.
 
 ## Roadmap
 
