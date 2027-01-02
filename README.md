@@ -1,3 +1,4 @@
+STILL UNDER DEVELOPMENT
 # Rhyax
 
 **Neutralize Claude Code's telemetry on Linux — transparently, verifiably, in one command.**
