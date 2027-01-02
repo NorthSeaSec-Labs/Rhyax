@@ -89,9 +89,10 @@ rhyax share                         # sanitized report of unknown endpoints your
 ```
 
 For the rare versions that were unpublished or altered, a **version number and sha256** is all we need
-to spot the gap. A cache-forensics module (extracting what your client contacted, sanitized, with your
-consent — nothing automatic) is on the roadmap: it turns every old install into a historical
-transmission record.
+to spot the gap. A cache-forensics module is on the roadmap: it is **opt-in** (run only when you invoke
+it) and recovers only the **request URLs** your client contacted — never your keys, never message
+bodies — scrubs identifiers before writing anything, has no network code path, and the report it writes
+is yours; sharing it is your decision.
 
 ## Licence
 
